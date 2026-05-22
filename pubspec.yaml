@@ -1,0 +1,31 @@
+name: netflix_like_app
+description: Netflix-like Flutter UI mock app with YouTube playback.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  youtube_player_iframe: ^5.2.2
+  google_fonts: ^7.0.0
+  flutter_svg: ^2.0.17
+  share_plus: ^12.0.1
+  flutter_launcher_icons: ^0.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: 'assets/images/icon.png'
+  remove_alpha_ios: true
